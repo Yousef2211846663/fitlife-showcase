@@ -139,31 +139,49 @@ Admin           →  /api/admin/users, /api/admin/payments/overview ...
 
 ## Screenshots
 
-> Screenshots are organized by role in the `/assets` folder.
+### Landing Page
+![Landing Page](assets/Landing-page.png)
 
-### Client Dashboard
-![Client Dashboard](assets/client-dashboard.png)
+---
 
-### Trainer — Program Builder
-![Program Builder](assets/trainer-program-builder.png)
+### Admin — Dashboard
+![Admin Dashboard](assets/Admin-Dashboard.png)
 
-### Nutritionist — Meal Plan Builder
-![Meal Plan Builder](assets/nutritionist-meal-plan.png)
+### Admin — Expert Wallet & Payments
+![Admin Expert Wallet](assets/Admin-payment-ExpertWallet.png)
 
-### Admin — Financial Dashboard
-![Admin Payments](assets/admin-payments.png)
+---
 
-### Workout Logging
-![Workout Log](assets/client-workout-log.png)
+### Trainer — Workout Management
+![Trainer Workouts](assets/trainer-workouts.png)
 
-### Progress Tracking
-![Progress](assets/client-progress.png)
+### Trainer — Exercise Library
+![Trainer Exercises](assets/trainer-exercise.png)
 
-### Expert Marketplace
-![Marketplace](assets/client-marketplace.png)
+### Trainer — Client Schedule
+![Trainer Client Schedule](assets/trainer-client-schudle.png)
 
-### In-App Messaging
-![Chat](assets/chat.png)
+---
+
+### Nutritionist — Meal Management
+![Nutritionist Meals](assets/Nutro-Meals.png)
+
+### Nutritionist — Food Database
+![Nutritionist Foods](assets/Nutro-Food.png)
+
+---
+
+### Client — Workout Tracking
+![Client Workouts](assets/client-workouts.png)
+
+### Client — Nutrition & Meals
+![Client Meals](assets/client-meals.png)
+
+### Client — Payment (Moamalat)
+![Client Payment](assets/client-moamalat.png)
+
+### Client — Profile
+![Client Profile](assets/Client-Profile.png)
 
 ---
 
