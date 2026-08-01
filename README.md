@@ -185,7 +185,7 @@ Admin           →  /api/admin/users, /api/admin/payments/overview ...
 
 **Yousef Osman** — Full-Stack Developer
 - 🔗 [LinkedIn](https://www.linkedin.com/in/yousef-osman-245798367/)
-- 🐙 [GitHub](https://github.com/Yousef2211846663)
+- 🐙 [GitHub](https://github.com/osmanyousef)
 - 📧 yo.osman@uot.edu.ly
 
 ---
